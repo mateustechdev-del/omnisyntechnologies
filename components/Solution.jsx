@@ -53,7 +53,7 @@ export function Solution({ slug }) {
         </figure>}
         <ol className="solution-steps">{product.steps.map(([title,description])=><li key={title}><h3>{title}</h3><p>{description}</p></li>)}</ol>
       </section>}
-      <section className="solution-highlight">
+      {slug !== "omnisoil" && <section className="solution-highlight">
         <div className="frame solution-grid">
           <div><h2>{highlight.headline}</h2><p>{highlight.description}</p></div>
           <figure className="solution-figure">
@@ -61,7 +61,7 @@ export function Solution({ slug }) {
             <figcaption>Imagem ilustrativa de aplicação no campo</figcaption>
           </figure>
         </div>
-      </section>
+      </section>}
       <section className="frame solution-content">
         <h2>Vantagens no campo</h2>
         <div className="solution-advantage-grid">
@@ -70,16 +70,11 @@ export function Solution({ slug }) {
           </article>)}
         </div>
       </section>
-      {core && <section className="solution-family"><div className="frame solution-content">
-        <h2>As três soluções do OmniCore</h2>
-        <div className="solution-steps solution-family-grid">{Object.entries(products).filter(([key])=>key!==coreSlug).map(([key,item])=><article key={key}><h3>{item.name}</h3><p>{item.title}</p><Link href={'/pt-br/'+key+'/'}>Conhecer {item.name} →</Link></article>)}</div>
-      </div></section>}
-      <section className="solution-close"><div className="frame">
-        <h2>{core ? "OmniCore na operação agrícola" : "Integração com o OmniCore"}</h2>
-        {!core && <Link className="solution-action" href={'/pt-br/'+coreSlug+'/'}>Conhecer o OmniCore</Link>}
+      {!core && <section className="solution-close"><div className="frame">
+        <h2>Integração com o OmniCore</h2>
+        <Link className="solution-action" href={'/pt-br/'+coreSlug+'/'}>Conhecer o OmniCore</Link>
         {contact && <a className="solution-action" href={contact}>Conversar sobre {product.name}</a>}
-        {core && !contact && <Link className="solution-action" href="/#solucoes">Explorar soluções</Link>}
-      </div></section>
+      </div></section>}
     </main>
     <SharedFooter/>
   </div>;

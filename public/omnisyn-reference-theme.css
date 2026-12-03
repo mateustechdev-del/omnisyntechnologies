@@ -117,3 +117,15 @@ body #page-container{padding-top:120px!important}
 #main-footer .omnisyn-footer-contact a{color:#edf9fd;text-decoration:underline;text-underline-offset:3px}
 #main-footer .omnisyn-footer-contact a:hover{color:#64e8e4}
 @media(max-width:820px){.omnisyn-footer-content{grid-template-columns:1fr;gap:20px}.omnisyn-footer-content nav{justify-content:start}}
+
+#solucoes .omni-portfolio-feature{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:0;border-radius:20px;background:#0d3444}
+#solucoes .omni-portfolio-feature>div{padding:clamp(24px,4vw,55px)}
+#solucoes .omni-portfolio-feature>img{min-height:100%;max-height:none;object-fit:cover;object-position:58% center}
+#solucoes .omni-current-stage{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:18px 0 12px;padding:0}
+#solucoes .omni-current-stage strong{padding:3px 9px;border:1px solid #78b9bf;border-radius:20px;color:#bbf5ef;font-size:.75rem}
+#solucoes .omni-stage-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0;margin:0;list-style:none}
+#solucoes .omni-stage-track li{border-top:3px solid #60838e;padding:7px 0;color:#fff;font-size:.8rem;line-height:1.4}
+#solucoes .omni-stage-track [aria-current=step]{border-color:#86edda;color:white;font-weight:700}
+#solucoes .omni-card-stage{align-self:flex-start;background:#e8f4f1;color:#174d4c;margin:0 0 10px;padding:4px 8px;border-radius:4px;font-size:.76rem;line-height:1.45}
+#solucoes .omni-card-stage strong{margin-right:5px}
+@media(max-width:700px){#solucoes .omni-portfolio-feature{grid-template-columns:1fr}#solucoes .omni-portfolio-feature>img{min-height:0;height:220px}}
