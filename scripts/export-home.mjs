@@ -153,7 +153,7 @@ const pageMetadata = {
   },
   "pd/index.html": {
     title: "P&D | OmniSyn",
-    description: "Projetos de pesquisa e desenvolvimento da OmniSyn para a realidade do campo."
+    description: "Conheça as linhas de pesquisa da OmniSyn em agrotecnologia, biotecnologia e Indústria 4.0."
   }
 };
 
